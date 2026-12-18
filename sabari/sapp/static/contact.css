@@ -1,0 +1,88 @@
+body {
+            background-image: url("BA GR.jpeg");
+            background-size: 100% 400px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        
+        }
+        
+          
+
+        h1 {
+          font-size: 100px;
+          color: #a8f0e7;
+          text-align: left;
+          margin-top: 15px;
+          letter-spacing: 4px;
+        }
+
+        h2{
+            font-size: 42px;
+            text-align: left;
+            color: white;
+            font-style: italic;
+        }
+        p
+        {
+           color: white;
+        }
+
+        
+
+        .quot {
+             font-size: 23px;
+             font-style: italic;
+             margin-top: 22px;
+             text-align: center;
+             color: antiquewhite;
+        }
+        .d{
+            font-size: 22px;
+            font-style: italic;
+            margin-top: 22px;
+            text-align: center;
+            color: antiquewhite;
+        }
+         .nav {
+            background-color: #333;
+            text-align: center;
+            padding: 15px;
+           
+         
+        }
+
+        .nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+       
+        .gallery {
+            display: flex;
+            justify-content: space-around;
+            gap: 40px;
+            margin: 30px auto;
+            width: 90%;
+        }
+
+        .interior img, .interiror img {
+             width: 100%;
+             height: 350px;
+            object-fit: cover;
+        }
+
+
+        .footer
+        {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            position: none;
+            bottom: 0;
+            width: 100%;
+        }

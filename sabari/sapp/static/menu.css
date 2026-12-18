@@ -1,0 +1,88 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+         }
+
+
+        body {
+            background-image: url("BA GR.jpeg");
+            background-size: 100% 400px;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+          
+
+
+
+        .nav {
+            background-color: #333;
+            text-align: center;
+            padding: 15px;
+         
+        }
+
+       
+        .nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        h1 {
+          font-size: 100px;
+          color: #a8f0e7;
+          text-align: left;
+          margin-top: 15px;
+          letter-spacing: 4px;
+        }
+
+        h2{
+            font-style: italic;
+        }
+
+        .cards {
+           display: grid;
+           grid-template-columns: repeat(8, 1fr);
+           gap: 12px;
+           padding: 0 20px;
+        }
+
+        .card {
+            background-color: beige;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            min-width: 0;
+        }
+
+        .card img {
+              width: 100%;
+              height: 190px;
+              object-fit: cover;
+              border-radius: 10px;
+        }
+
+        .card h2 {
+            font-size: 24px;
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+
+
+
+        .footer{
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            position: Fixed;
+            bottom: 0;
+            width: 100%;
+        }
